@@ -1,0 +1,6 @@
+,AUC,Gini,KS,mean_predicted,actual
+"1 Logit, no lender fields",0.6779,0.3558,0.2611,0.1357,0.1413
+"2 Logit, with lender fields",0.6919,0.3838,0.2808,0.1338,0.1413
+"3 Tree, no lender fields",0.6819,0.3638,0.2643,0.1342,0.1413
+"4 Tree, with lender fields",0.6929,0.3859,0.2826,0.131,0.1413
+"5 Binned logit, no lender",0.6765,0.353,0.2579,0.1342,0.1413

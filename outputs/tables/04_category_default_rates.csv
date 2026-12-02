@@ -1,0 +1,81 @@
+feature,category,n_loans,default_rate
+addr_state,CA,82645,14.31
+addr_state,NY,45980,15.45
+addr_state,TX,44540,13.72
+addr_state,FL,38396,15.49
+addr_state,IL,22243,12.26
+addr_state,NJ,19822,14.56
+addr_state,PA,18292,14.08
+addr_state,GA,17657,12.18
+addr_state,OH,17548,14.75
+addr_state,VA,15055,13.94
+addr_state,NC,14578,14.32
+addr_state,MI,14508,14.01
+addr_state,AZ,12870,14.06
+addr_state,MD,12292,14.37
+addr_state,WA,12040,11.2
+addr_state,MA,12016,12.79
+addr_state,CO,11548,11.36
+addr_state,MN,9770,14.25
+addr_state,IN,8881,14.81
+addr_state,MO,8477,15.26
+addr_state,TN,8441,16.05
+addr_state,NV,8167,17.42
+addr_state,CT,8126,11.95
+addr_state,WI,7205,12.05
+addr_state,OR,6996,10.93
+addr_state,AL,6457,16.66
+addr_state,LA,6308,15.96
+addr_state,SC,6213,11.11
+addr_state,KY,5000,14.24
+addr_state,OK,4906,17.24
+addr_state,KS,4773,11.06
+addr_state,AR,4028,17.48
+addr_state,UT,3705,12.69
+addr_state,NM,3105,15.1
+addr_state,HI,2792,13.72
+addr_state,NH,2627,9.17
+addr_state,MS,2473,18.72
+addr_state,WV,2446,10.67
+addr_state,RI,2331,13.0
+addr_state,MT,1596,11.65
+addr_state,DC,1503,10.18
+addr_state,DE,1465,13.38
+addr_state,AK,1362,13.66
+addr_state,WY,1204,11.63
+addr_state,SD,1128,16.13
+addr_state,VT,1096,9.58
+addr_state,NE,756,19.31
+addr_state,ME,335,10.45
+addr_state,ND,311,15.76
+addr_state,ID,3,0.0
+addr_state,IA,2,50.0
+emp_length,10+ years,172678,12.59
+emp_length,2 years,49293,14.09
+emp_length,< 1 year,44293,14.72
+emp_length,3 years,44100,14.07
+emp_length,1 year,35988,14.68
+emp_length,,33601,20.63
+emp_length,5 years,33394,13.98
+emp_length,4 years,31700,14.1
+emp_length,8 years,27333,14.14
+emp_length,7 years,27105,13.67
+emp_length,6 years,25542,13.91
+emp_length,9 years,20991,14.01
+purpose,debt_consolidation,313370,14.74
+purpose,credit_card,136850,11.75
+purpose,home_improvement,31253,12.66
+purpose,other,28164,16.42
+purpose,major_purchase,10060,13.47
+purpose,medical,5799,17.38
+purpose,car,5183,12.12
+purpose,small_business,5072,22.93
+purpose,moving,3760,19.92
+purpose,vacation,3658,15.86
+purpose,house,2008,18.58
+purpose,wedding,512,13.87
+purpose,renewable_energy,328,19.51
+purpose,educational,1,0.0
+verification_status,Source Verified,200683,14.34
+verification_status,Not Verified,181428,11.52
+verification_status,Verified,163907,16.56

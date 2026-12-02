@@ -1,0 +1,4 @@
+issue_year,n_loans,n_unknown,pct_unknown,default_rate_unknown,default_rate_known,default_rate_all,gap
+2013,100422,4995,4.97,17.94,12.03,12.33,5.91
+2014,162569,9646,5.93,20.16,13.32,13.73,6.84
+2015,283025,18960,6.7,21.58,14.41,14.89,7.17

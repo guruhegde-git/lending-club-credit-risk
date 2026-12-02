@@ -1,0 +1,4 @@
+,Model 1 (no lender fields),Model 2 (with lender fields),difference
+AUC,0.6779,0.6919,0.014000000000000012
+Gini,0.3558,0.3838,0.02799999999999997
+KS,0.2611,0.2808,0.019699999999999995

@@ -1,0 +1,13 @@
+segment,n_loans,share_of_loans_pct,default_rate,profit_pct_before_cost,profit_pct_after_cost,profit_after_cost_musd
+wedding,3,0.0,0.0,15.0,11.0,0.0
+other,15412,5.4,16.95,8.35,4.35,5.6
+credit_card,70650,25.0,12.23,7.66,3.66,35.9
+debt_consolidation,160983,56.9,15.73,7.41,3.41,72.9
+home_improvement,17160,6.1,13.51,7.27,3.27,6.8
+house,1004,0.4,21.61,7.04,3.04,0.4
+car,2768,1.0,13.29,6.85,2.85,0.7
+medical,3146,1.1,17.83,6.8,2.8,0.6
+small_business,2425,0.9,22.97,6.49,2.49,0.8
+moving,2061,0.7,20.33,6.32,2.32,0.3
+major_purchase,5342,1.9,14.45,6.17,2.17,1.2
+vacation,2071,0.7,16.32,5.99,1.99,0.2

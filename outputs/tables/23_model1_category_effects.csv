@@ -1,0 +1,71 @@
+variable,level,baseline,diff_vs_baseline,odds_ratio
+home_ownership,MORTGAGE,MORTGAGE,0.0,1.0
+home_ownership,OWN,MORTGAGE,-0.012,0.988
+home_ownership,RENT,MORTGAGE,0.136,1.146
+verification_status,Not Verified,Not Verified,0.0,1.0
+verification_status,Source Verified,Not Verified,0.059,1.06
+verification_status,Verified,Not Verified,0.017,1.017
+purpose,car,debt_consolidation,-0.078,0.925
+purpose,credit_card,debt_consolidation,-0.177,0.838
+purpose,debt_consolidation,debt_consolidation,0.0,1.0
+purpose,home_improvement,debt_consolidation,0.107,1.113
+purpose,house,debt_consolidation,0.141,1.151
+purpose,major_purchase,debt_consolidation,0.041,1.042
+purpose,medical,debt_consolidation,0.421,1.523
+purpose,moving,debt_consolidation,0.387,1.472
+purpose,other,debt_consolidation,0.29,1.337
+purpose,small_business,debt_consolidation,0.856,2.355
+purpose,vacation,debt_consolidation,0.218,1.243
+purpose,wedding,debt_consolidation,0.162,1.175
+addr_state,AK,CA,-0.157,0.855
+addr_state,AL,CA,0.126,1.135
+addr_state,AR,CA,0.086,1.09
+addr_state,AZ,CA,-0.104,0.901
+addr_state,CA,CA,0.0,1.0
+addr_state,CO,CA,-0.198,0.82
+addr_state,CT,CA,-0.075,0.928
+addr_state,DC,CA,-0.232,0.793
+addr_state,DE,CA,-0.111,0.895
+addr_state,FL,CA,0.064,1.066
+addr_state,GA,CA,-0.124,0.883
+addr_state,HI,CA,-0.104,0.901
+addr_state,IL,CA,-0.123,0.884
+addr_state,IN,CA,0.049,1.05
+addr_state,KS,CA,-0.265,0.767
+addr_state,KY,CA,-0.018,0.982
+addr_state,LA,CA,-0.029,0.972
+addr_state,MA,CA,0.064,1.066
+addr_state,MD,CA,0.084,1.087
+addr_state,MI,CA,-0.014,0.986
+addr_state,MN,CA,0.041,1.042
+addr_state,MO,CA,0.059,1.061
+addr_state,MS,CA,0.086,1.09
+addr_state,MT,CA,-0.341,0.711
+addr_state,NC,CA,-0.014,0.986
+addr_state,NE,CA,-0.013,0.987
+addr_state,NH,CA,-0.28,0.756
+addr_state,NJ,CA,0.137,1.147
+addr_state,NM,CA,0.098,1.103
+addr_state,NV,CA,0.179,1.196
+addr_state,NY,CA,0.103,1.109
+addr_state,OH,CA,0.009,1.009
+addr_state,OK,CA,0.175,1.192
+addr_state,OR,CA,-0.134,0.875
+addr_state,OTHER,CA,-0.023,0.978
+addr_state,PA,CA,-0.067,0.935
+addr_state,RI,CA,-0.121,0.886
+addr_state,SC,CA,-0.362,0.696
+addr_state,SD,CA,-0.036,0.965
+addr_state,TN,CA,0.225,1.253
+addr_state,TX,CA,-0.113,0.893
+addr_state,UT,CA,-0.054,0.948
+addr_state,VA,CA,0.097,1.102
+addr_state,VT,CA,-0.202,0.817
+addr_state,WA,CA,-0.186,0.83
+addr_state,WI,CA,-0.062,0.94
+addr_state,WV,CA,-0.341,0.711
+addr_state,WY,CA,-0.015,0.985
+emp_length_grp,0-1 yrs,2-9 yrs,0.003,1.003
+emp_length_grp,10+ yrs,2-9 yrs,-0.043,0.958
+emp_length_grp,2-9 yrs,2-9 yrs,0.0,1.0
+emp_length_grp,Unknown,2-9 yrs,0.288,1.333

@@ -1,0 +1,22 @@
+
+# Local datasets and databases
+data/
+*.duckdb
+*.db
+*.sqlite
+
+# Generated temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# R history
+.Rhistory
+
+# System files
+.DS_Store
+Thumbs.db
